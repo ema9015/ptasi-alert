@@ -1,5 +1,5 @@
 {
- "piw_offset": 58,
+ "piw_offset": 87,
  "przetworzone": [],
  "adresy": [
   "http://bialystok.wiw.gov.pl/a,27,nowe-zalecenia-dla-drobiarzy",
@@ -11,6 +11,7 @@
   "http://epuap.gov.pl/wps/portal/!ut/p/a1/hY4_D4IwEMU_i0NXepQ_ohuDg8SEQaPQxZRQASm0KQWin140LiaKN917-d17hylOMG3ZUBXMVLJl4qmpf7ZXxLXJHqJ443qwPR4iEix9Ai6ZgHQC4MeE8O_-hOksEjtvYKYiwrQQMnu9m4Zt5gQFpppfuOba6vVkl8aoNQIE4zhanehVV1tKIOAda6S-s3xac1n3DW_NDQHxA6s0zde8UnY",
   "http://izba.pomorskie.pl/",
   "http://piw-aleksakuj.naszbip.pl/pliki/plik/rozporzadzenie-nr-17-2025-nd-1761636609.pdf",
+  "http://piw-gliwice.pl/index.php/2-uncategorised/204-komunikat-dla-hodowcow-drobiu-oraz-wlascicieli-stad-przyzagrodowych",
   "http://piw-gliwice.pl/index.php/aktualnosci/131-wytyczne-powiatowego-lekarza-weterynarii-w-gliwicach-dla-hodowcow-drobiu",
   "http://piw-gliwice.pl/index.php/aktualnosci/171-rzekomy-pomor-drobiu-w-polsce",
   "http://piw-gliwice.pl/index.php/aktualnosci/186-nd-obowiazkowe-szczepienia",
@@ -80,6 +81,7 @@
   "http://www.piw-czarnkow.pl/images/stories/Aktualnosci/ulotka_upaly_drob.pdf",
   "http://www.piw-czestochowa.pl/artykuly/217",
   "http://www.piw-czestochowa.pl/artykuly/218",
+  "http://www.piw-czestochowa.pl/artykuly/223",
   "http://www.piw-czestochowa.pl/kategorie/grypa_ptakow",
   "http://www.piw-raciborz.pl/fermy-drobiu-rzeznego/",
   "http://www.piw-szydlowiec.pl/art,101,zasady-ktorych-nalezy-przestrzegac-w-celu-ochrony-gospodarstwa-przed-wirusem-wysoce-zjadliwej-grypy-ptakow",
@@ -559,6 +561,7 @@
   "https://www.wetgiw.gov.pl/main/komunikaty/-Glowny-Lekarz-Weterynarii-informuje-o-wyznaczeniu-ogniska-wysoce-zjadliwej-grypy-ptakow-HPAI-u-drobiu/idn:1520?fbclid=IwAR0fnr10Hv0FjQdZB_K_iyUiIk8ic3oOum-gECVn-GYGazONHcLesCzxV_A",
   "https://www.wetgiw.gov.pl/main/komunikaty/Komunikat-Glownego-Lekarza-Weterynarii-dotyczacy-zagrozenia-grypa-ptakow-w-zwiazku-z-jesiennymi-migracjami-dzikiego-ptactwa-/idn:3250",
   "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/grypa-ptakow",
+  "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/grypa-ptakow?fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETBjSkhLb2JlemRObXg0NndOc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHwa8OhTS7F2NmcLQQ3pMcyE707Pk76J2nVkFytZSW3vfx4BHgEQLAghyBePM_aem_koPLpNfCFRGL6n4ylnknuw",
   "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/o-grypie-ptakow",
   "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/rzekomy-pomor-drobiu-nd",
   "https://www.wetgiw.gov.pl/nadzor-weterynaryjny/zapobieganie-grypie-ptakow-kampania-efsa-no-bird-flu-stop-grypie-ptakow-chron-swoje-gospodarstwo",
@@ -700,5 +703,5 @@
   "CBMiywFBVV95cUxPOXpVUldjc1EwUF9fd0gyQ3RiMHp6VXZxSEhJRlhRc04xaU1udjA5QS1xV1RQWjRpMGFpcWJJeUJ2ZXJ0NEN1RVJmM2tnd1B2YWFDbVJfdWJLSnRWN1VnVk52RW5aWVpEeTBPSG5VNlNSTjZlV0JaZlRHNkt6WWxTZkpSX3ZPQjJJNUZ2WTNUTk15MHVBNWl0Sy04NFpLUGVwRzM4S3RkWlVvRlNaa1AzNUlLbXR5V2xjc3AyWmZjM3ZmUUNtdmFJR01VWQ",
   "CBMizgFBVV95cUxOMk1fLWN0ZHlhRGJxUGp1T2ttOGZCdDlBTVYwSG5mNE40NE16SUdUT1B3X3RlbFJQcjJjS0NHQ0o5c0J4Z0N6NGhBVkRqZENyZ0FvRno2azZQT0JNelpkT1V3a0ZKT1U1MEtxS3B4c0lKZDJ6UUdKdmNGVlpxZHgtS2RHQmdMa19YejVaM3E1MDJydTNwNzRYdmdoX0ZNNkNRT3BoazhtaUxqY0hmVUdaWmp1Wk1MYkdrNXlWUHI3NTR2MmV5QjRFVjE3Y3B2Zw"
  ],
- "ostatnie_uruchomienie": "2026-12-01T00:36+01:00"
+ "ostatnie_uruchomienie": "2026-12-01T13:18+01:00"
 }

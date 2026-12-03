@@ -1,9 +1,16 @@
 {
- "aktualizacja": "2026-12-02T12:09+01:00",
+ "aktualizacja": "2026-12-03T14:32+01:00",
  "dni_aktywne": 45,
  "bledy": [
+  "nie znaleziono strony WIW: lubelskie",
+  "nie znaleziono strony WIW: łódzkie",
+  "nie znaleziono strony WIW: małopolskie",
+  "nie znaleziono strony WIW: świętokrzyskie",
+  "nie znaleziono strony WIW: zachodniopomorskie",
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
+  "https://piwnowasol.pl/news/99/61/Stop-grypie-ptaków-chroń-swoje-gospodarstwo.html: 'ascii' codec can't encode character '\\xf3' in position 32: ordinal not in range(128)",
+  "wiadomości: HTTP Error 429: Too Many Requests",
   "wiadomości: HTTP Error 429: Too Many Requests"
  ],
  "zdarzenia": [

@@ -1,9 +1,12 @@
 {
- "aktualizacja": "2026-12-05T08:52+01:00",
+ "aktualizacja": "2026-12-05T17:56+01:00",
  "dni_aktywne": 45,
  "bledy": [
+  "lista GIW str. 2: HTTP Error 503: Service Unavailable",
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
-  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
+  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
+  "WIW (podkarpackie): <urlopen error timed out>",
+  "http://www.piw.ostroleka.pl/index.php?view=article&amp;amp;id=183:komunikat-glownego-lekarza-weterynarii-dotyczacy-zagrozenia-grypa-ptakow-w-zwiazku-z-jesiennymi-migracjami-dzikiego-ptactwa&amp;amp;catid=9: HTTP Error 404: Not Found"
  ],
  "zdarzenia": [
   {

@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-05T23:59+01:00",
+ "aktualizacja": "2026-12-06T04:52+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
@@ -446,7 +446,7 @@
    "lon": 20.63,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:06+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -476,7 +476,7 @@
    "lon": 20.63,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:06+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -506,7 +506,7 @@
    "lon": 18.65,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:06+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -536,7 +536,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T11:06+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -566,7 +566,7 @@
    "lon": 22.0,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:06+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -596,7 +596,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T11:06+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -626,7 +626,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T11:06+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -656,7 +656,7 @@
    "lon": 18.01,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:06+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -686,7 +686,7 @@
    "lon": 18.7794991,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -716,7 +716,7 @@
    "lon": 18.7794991,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -746,7 +746,7 @@
    "lon": 18.01,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne",
+   "status": "wygasa",
    "obszar": null
   },
   {
@@ -777,7 +777,7 @@
    "lon": 18.65,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -807,7 +807,7 @@
    "lon": 21.7697417,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -837,7 +837,7 @@
    "lon": 21.7697417,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -867,7 +867,7 @@
    "lon": 18.01,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -897,7 +897,7 @@
    "lon": 22.57,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -927,7 +927,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -957,7 +957,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -987,7 +987,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1017,7 +1017,7 @@
    "lon": 14.9663609,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1047,7 +1047,7 @@
    "lon": 15.51,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1077,7 +1077,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1107,7 +1107,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1137,7 +1137,7 @@
    "lon": 15.51,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1167,7 +1167,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1197,7 +1197,7 @@
    "lon": 21.01,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1227,7 +1227,7 @@
    "lon": 21.01,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne",
+   "status": "wygasa",
    "obszar": null
   },
   {
@@ -1258,7 +1258,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1288,7 +1288,7 @@
    "lon": 19.9415837,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1318,7 +1318,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1348,7 +1348,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1378,7 +1378,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1408,7 +1408,7 @@
    "lon": 21.01,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1438,7 +1438,7 @@
    "lon": 17.8552928,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1468,7 +1468,7 @@
    "lon": 19.9415837,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1498,7 +1498,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1528,7 +1528,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1558,7 +1558,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1588,7 +1588,7 @@
    "lon": 19.9415837,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1618,7 +1618,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1648,7 +1648,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1678,7 +1678,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1708,7 +1708,7 @@
    "lon": 19.9415837,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1738,7 +1738,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1768,7 +1768,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1798,7 +1798,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1828,7 +1828,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1858,7 +1858,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1888,7 +1888,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1918,7 +1918,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1948,7 +1948,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -1978,7 +1978,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T13:08+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2008,7 +2008,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T13:08+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2038,7 +2038,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T13:08+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2068,7 +2068,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T13:08+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2098,7 +2098,7 @@
    "lon": 17.93,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T13:08+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2128,7 +2128,7 @@
    "lon": 17.8324817,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T13:08+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2158,7 +2158,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2188,7 +2188,7 @@
    "lon": 17.8552928,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2218,7 +2218,7 @@
    "lon": 19.02,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2248,7 +2248,7 @@
    "lon": 19.02,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2278,7 +2278,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2308,7 +2308,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2338,7 +2338,7 @@
    "lon": 19.02,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": "Kopienica",
@@ -2368,7 +2368,7 @@
    "lon": 18.7320671,
    "dokladnosc": "gmina",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2398,7 +2398,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2428,7 +2428,7 @@
    "lon": 19.02,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2458,7 +2458,7 @@
    "lon": 19.02,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2488,7 +2488,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2549,7 +2549,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2579,7 +2579,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2609,7 +2609,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2639,7 +2639,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:29+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2669,7 +2669,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:29+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2699,7 +2699,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:29+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2729,7 +2729,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:29+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2759,7 +2759,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:29+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2789,7 +2789,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:29+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2819,7 +2819,7 @@
    "lon": 17.8552928,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:29+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2849,7 +2849,7 @@
    "lon": 17.5868304,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2879,7 +2879,7 @@
    "lon": 17.8552928,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2909,7 +2909,7 @@
    "lon": 20.63,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2939,7 +2939,7 @@
    "lon": 17.5868304,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2969,7 +2969,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -2999,7 +2999,7 @@
    "lon": 17.8552928,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3029,7 +3029,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3059,7 +3059,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3120,7 +3120,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3150,7 +3150,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3180,7 +3180,7 @@
    "lon": 16.93,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3210,7 +3210,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3240,7 +3240,7 @@
    "lon": 17.8552928,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3270,7 +3270,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3300,7 +3300,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3330,7 +3330,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3360,7 +3360,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3390,7 +3390,7 @@
    "lon": 18.0048963,
    "dokladnosc": "gmina",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3420,7 +3420,7 @@
    "lon": 18.0048963,
    "dokladnosc": "gmina",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3450,7 +3450,7 @@
    "lon": 18.0048963,
    "dokladnosc": "gmina",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3480,7 +3480,7 @@
    "lon": 18.0048963,
    "dokladnosc": "gmina",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3510,7 +3510,7 @@
    "lon": 16.93,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3540,7 +3540,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3570,7 +3570,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3600,7 +3600,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3630,7 +3630,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3660,7 +3660,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3690,7 +3690,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3720,7 +3720,7 @@
    "lon": 16.93,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3750,7 +3750,7 @@
    "lon": 16.93,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3780,7 +3780,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3810,7 +3810,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3840,7 +3840,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3870,7 +3870,7 @@
    "lon": 16.93,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3900,7 +3900,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3930,7 +3930,7 @@
    "lon": null,
    "dokladnosc": null,
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3960,7 +3960,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -3990,7 +3990,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": "Buchowo",
@@ -4023,7 +4023,7 @@
    "lon": 17.19777,
    "dokladnosc": "miejscowosc",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -4053,7 +4053,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -4083,7 +4083,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -4113,7 +4113,7 @@
    "lon": 16.8570391,
    "dokladnosc": "gmina",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -4143,7 +4143,7 @@
    "lon": 16.93,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "aktywne",
+   "status": "wygasa",
    "obszar": null
   },
   {
@@ -4174,7 +4174,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T19:49+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -4204,7 +4204,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T19:49+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -4234,7 +4234,7 @@
    "lon": 17.8552928,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T19:49+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -5417,7 +5417,7 @@
    "lon": 19.9415837,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "wygasa"
+   "status": "zniesione"
   },
   {
    "miejscowosc": null,
@@ -7689,36 +7689,6 @@
    "lon": 14.9663609,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "zniesione"
-  },
-  {
-   "miejscowosc": null,
-   "gmina": null,
-   "powiat": "lekarza",
-   "woj": "wielkopolskie",
-   "liczba": null,
-   "ptaki": "zwierzęta z gatunków wrażliwych",
-   "nr": null,
-   "data": "2025-10-31",
-   "choroba": "HPAI",
-   "typ": "komunikat",
-   "tytul_zrodla": "ROZPORZĄDZENIE WOJEWODY WIELKOPOLSKIEGO z dnia 31 października 2025 r.\nw sprawie przeciwdziałania rozprzestrzenianiu się wysoce zjadliwej grypy ptaków\n(HPAI) oraz rzekomego pomoru drobiu (ND) na terenie województwa wielkopolskiego.",
-   "zrodlo": "https://piw.gniezno.pl/wp-content/uploads/2025/11/rozporzadzenie_wojewody_wielkopolskiego_z_31.10.2025_r.pdf",
-   "rodzaj": "komunikat",
-   "potwierdzenie": "urzędowe",
-   "zrodlo_rodzaj": "PIW",
-   "zrodla": [
-    {
-     "t": "ROZPORZĄDZENIE WOJEWODY WIELKOPOLSKIEGO z dnia 31 października 2025 r.\nw sprawie przeciwdziałania rozprzestrzenianiu się wysoce zjadliwej grypy ptaków\n(HPAI) oraz rzekomego pomoru drobiu (ND) na teren",
-     "u": "https://piw.gniezno.pl/wp-content/uploads/2025/11/rozporzadzenie_wojewody_wielkopolskiego_z_31.10.2025_r.pdf",
-     "typ": "Strona internetowa Powiatowego Inspektoratu w Gnieźnie"
-    }
-   ],
-   "id": "reg-8ed16a9aed-1",
-   "lat": 52.41,
-   "lon": 16.93,
-   "dokladnosc": "województwo",
-   "dodano": "2026-11-05T14:29+01:00",
    "status": "zniesione"
   }
  ]

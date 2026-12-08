@@ -1,9 +1,10 @@
 {
- "aktualizacja": "2026-12-08T03:54+01:00",
+ "aktualizacja": "2026-12-08T15:05+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
-  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
+  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
+  "wiadomości: HTTP Error 429: Too Many Requests"
  ],
  "zdarzenia": [
   {
@@ -34,6 +35,34 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-12-08T03:54+01:00",
+   "status": "aktywne"
+  },
+  {
+   "choroba": "HPAI",
+   "typ": "drob",
+   "rodzaj": "ognisko",
+   "woj": "wielkopolskie",
+   "powiat": null,
+   "gmina": null,
+   "miejscowosc": null,
+   "potwierdzenie": "media",
+   "tytul_zrodla": "147 ognisk grypy ptaków. Wielkopolska ponownie na liście - Agropolska",
+   "liczba": null,
+   "ptaki": null,
+   "data": "2026-12-08",
+   "zrodla": [
+    {
+     "t": "147 ognisk grypy ptaków. Wielkopolska ponownie na liście - Agropolska",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdXhBTllSTkxZWmZnbnRQNHZMT3BSN1gzcFd0MmFKZXNXdUFxQ3c1Ylphd0dmYmprM1I5cS1IcFBQcnhERXVXLTFvSzRNaUdmYkpHQ2VRRXdhbW9VRWRNSmJXc1RINWxDNTdvYVY5TVVTS3ZOakJPclVZQjRpNDBJc1FPX0h4MXpUMUl4R0xfQk5uamxOVV93dU5WZw?oc=5",
+     "typ": "Agropolska"
+    }
+   ],
+   "id": "news-8ed19a6492",
+   "lat": 52.41,
+   "lon": 16.93,
+   "dokladnosc": "województwo",
+   "dodano": "2026-12-08T15:05+01:00",
+   "zrodlo": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdXhBTllSTkxZWmZnbnRQNHZMT3BSN1gzcFd0MmFKZXNXdUFxQ3c1Ylphd0dmYmprM1I5cS1IcFBQcnhERXVXLTFvSzRNaUdmYkpHQ2VRRXdhbW9VRWRNSmJXc1RINWxDNTdvYVY5TVVTS3ZOakJPclVZQjRpNDBJc1FPX0h4MXpUMUl4R0xfQk5uamxOVV93dU5WZw?oc=5",
    "status": "aktywne"
   },
   {

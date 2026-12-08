@@ -1,12 +1,41 @@
 {
- "aktualizacja": "2026-12-07T13:56+01:00",
+ "aktualizacja": "2026-12-08T03:54+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
-  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
-  "WIW (podkarpackie): <urlopen error _ssl.c:994: The handshake operation timed out>"
+  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
  ],
  "zdarzenia": [
+  {
+   "miejscowosc": null,
+   "gmina": null,
+   "powiat": "inspektorat",
+   "woj": "cała Polska",
+   "liczba": null,
+   "ptaki": null,
+   "nr": null,
+   "data": "2026-12-08",
+   "choroba": "HPAI",
+   "typ": "komunikat",
+   "tytul_zrodla": "Powiatowy Inspektorat Weterynarii w Toruniu - Komunikat GLW ",
+   "zrodlo": "http://www.piw.torun.pl/index.php/121-ptasia-grypa/392-komunikat-glw",
+   "rodzaj": "komunikat",
+   "potwierdzenie": "urzędowe",
+   "zrodlo_rodzaj": "PIW",
+   "zrodla": [
+    {
+     "t": "Powiatowy Inspektorat Weterynarii w Toruniu - Komunikat GLW ",
+     "u": "http://www.piw.torun.pl/index.php/121-ptasia-grypa/392-komunikat-glw",
+     "typ": "www.piw.torun.pl"
+    }
+   ],
+   "id": "reg-08394143bf-1",
+   "lat": 51.2470929,
+   "lon": 22.5535534,
+   "dokladnosc": "powiat",
+   "dodano": "2026-12-08T03:54+01:00",
+   "status": "aktywne"
+  },
   {
    "choroba": "HPAI",
    "typ": "drob",
@@ -387,7 +416,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-07T06:18+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,

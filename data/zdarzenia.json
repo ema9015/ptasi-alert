@@ -1,10 +1,9 @@
 {
- "aktualizacja": "2026-12-08T15:05+01:00",
+ "aktualizacja": "2026-12-09T01:44+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
-  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
-  "wiadomości: HTTP Error 429: Too Many Requests"
+  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
  ],
  "zdarzenia": [
   {
@@ -63,6 +62,34 @@
    "dokladnosc": "województwo",
    "dodano": "2026-12-08T15:05+01:00",
    "zrodlo": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdXhBTllSTkxZWmZnbnRQNHZMT3BSN1gzcFd0MmFKZXNXdUFxQ3c1Ylphd0dmYmprM1I5cS1IcFBQcnhERXVXLTFvSzRNaUdmYkpHQ2VRRXdhbW9VRWRNSmJXc1RINWxDNTdvYVY5TVVTS3ZOakJPclVZQjRpNDBJc1FPX0h4MXpUMUl4R0xfQk5uamxOVV93dU5WZw?oc=5",
+   "status": "aktywne"
+  },
+  {
+   "choroba": "inne",
+   "typ": "drob",
+   "rodzaj": "ognisko",
+   "woj": "mazowieckie",
+   "powiat": "ostrowski",
+   "gmina": null,
+   "miejscowosc": null,
+   "potwierdzenie": "media",
+   "tytul_zrodla": "Ogniska groźnych chorób drobiu w powiecie ostrowskim i regionie - Infostrow.pl",
+   "liczba": null,
+   "ptaki": null,
+   "data": "2026-12-08",
+   "zrodla": [
+    {
+     "t": "Ogniska groźnych chorób drobiu w powiecie ostrowskim i regionie - Infostrow.pl",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUxXVzZnYi1qaF9fcV9nQUZUcTRCc1VZVVRNN1loeWtPSXRtQ0RJOGpmaVBVNGYyRFpTTnMyTEI1WFB1aGZIazZiMWgteE5HLUtrVnVGVjI1SWNaa3FPZ2JjR2VYYjNWM0JnYllyYVQ5VlFLdHNCREdsVkNzb1ZySXJlVkhyWVZDdUhYb2gyUmdwSEdjQ3J3NEtwd29raHY5R1FSdjFYek9xTmVR?oc=5",
+     "typ": "Infostrow.pl"
+    }
+   ],
+   "id": "news-2063f189eb",
+   "lat": 52.7950393,
+   "lon": 21.9887534,
+   "dokladnosc": "powiat",
+   "dodano": "2026-12-09T01:44+01:00",
+   "zrodlo": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUxXVzZnYi1qaF9fcV9nQUZUcTRCc1VZVVRNN1loeWtPSXRtQ0RJOGpmaVBVNGYyRFpTTnMyTEI1WFB1aGZIazZiMWgteE5HLUtrVnVGVjI1SWNaa3FPZ2JjR2VYYjNWM0JnYllyYVQ5VlFLdHNCREdsVkNzb1ZySXJlVkhyWVZDdUhYb2gyUmdwSEdjQ3J3NEtwd29raHY5R1FSdjFYek9xTmVR?oc=5",
    "status": "aktywne"
   },
   {

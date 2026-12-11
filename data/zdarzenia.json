@@ -1,7 +1,8 @@
 {
- "aktualizacja": "2026-12-10T19:20+01:00",
+ "aktualizacja": "2026-12-11T10:23+01:00",
  "dni_aktywne": 45,
  "bledy": [
+  "lista GIW str. 1: HTTP Error 503: Service Unavailable",
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
  ],
@@ -412,7 +413,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-10T10:52+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -7745,36 +7746,6 @@
    "lon": 21.01,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "zniesione"
-  },
-  {
-   "miejscowosc": null,
-   "gmina": null,
-   "powiat": "gorzowski",
-   "woj": "lubuskie",
-   "liczba": null,
-   "ptaki": null,
-   "nr": null,
-   "data": "2025-11-05",
-   "choroba": "HPAI",
-   "typ": "komunikat",
-   "tytul_zrodla": "GRYPA PTAKÓW 2025",
-   "zrodlo": "https://piw.gorzow.com/strona/146,l.html",
-   "rodzaj": "komunikat",
-   "potwierdzenie": "urzędowe",
-   "zrodlo_rodzaj": "PIW",
-   "zrodla": [
-    {
-     "t": "GRYPA PTAKÓW 2025",
-     "u": "https://piw.gorzow.com/strona/146,l.html",
-     "typ": "PIW Gorzów Wielkopolski"
-    }
-   ],
-   "id": "reg-63de49d6e6-1",
-   "lat": 52.7386246,
-   "lon": 14.9663609,
-   "dokladnosc": "powiat",
-   "dodano": "2026-11-05T11:07+01:00",
    "status": "zniesione"
   }
  ]

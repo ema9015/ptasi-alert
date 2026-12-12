@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-12T03:45+01:00",
+ "aktualizacja": "2026-12-12T18:55+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
@@ -32,6 +32,36 @@
    "dokladnosc": "powiat",
    "dodano": "2026-12-12T03:45+01:00",
    "zrodlo": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUNsa2hZdjNQVGxYeEs4Z0dtVHpSTGJFZmlfVmp0dGxSSkNjb2d3X3ZTTzQxblJlRUF6YUpNYkZKU3NBZ01NTVljTVotX21KNVRfUVJLQUNmZjQ5N0RNR2lyZEU0N2M4UkFMTm93VXZEdDgyRXU2elZuZEQ2OUNlZnhMcGNDZ28?oc=5",
+   "status": "aktywne"
+  },
+  {
+   "miejscowosc": "Chełchy",
+   "gmina": "Świętajno",
+   "powiat": "olecki",
+   "woj": "warmińsko-mazurskie",
+   "liczba": null,
+   "ptaki": null,
+   "nr": null,
+   "data": "2026-12-10",
+   "choroba": "HPAI",
+   "typ": "drob",
+   "tytul_zrodla": "Komunikat Warmińsko-Mazurskiego Wojewódzkiego Lekarza Weterynarii o stwierdzeniu w 2026 r. dwudziestego pierwszego ogniska grypy ptaków u drobiu na terenie województwa warmińsko-mazurskiego",
+   "zrodlo": "https://olsztyn.wiw.gov.pl/wiadomosc/komunikat-warminsko-mazurskiego-wojewodzkiego-lekarza-weterynarii-o-stwierdzeniu-w-2026-r-dwudziestego-pierwszego-ogniska-grypy-ptakow-u-drobiu-na-terenie-wojewodztwa-warminsko-mazurskiego",
+   "rodzaj": "ognisko",
+   "potwierdzenie": "urzędowe",
+   "zrodlo_rodzaj": "WIW",
+   "zrodla": [
+    {
+     "t": "Komunikat Warmińsko-Mazurskiego Wojewódzkiego Lekarza Weterynarii o stwierdzeniu w 2026 r. dwudziestego pierwszego ogniska grypy ptaków u drobiu na terenie województwa warmińsko-mazurskiego",
+     "u": "https://olsztyn.wiw.gov.pl/wiadomosc/komunikat-warminsko-mazurskiego-wojewodzkiego-lekarza-weterynarii-o-stwierdzeniu-w-2026-r-dwudziestego-pierwszego-ogniska-grypy-ptakow-u-drobiu-na-terenie-wojewodztwa-warminsko-mazurskiego",
+     "typ": "WIW (warmińsko-mazurskie)"
+    }
+   ],
+   "id": "reg-5cb0c22e90-1",
+   "lat": 54.04312,
+   "lon": 22.293,
+   "dokladnosc": "miejscowosc",
+   "dodano": "2026-12-12T18:55+01:00",
    "status": "aktywne"
   },
   {

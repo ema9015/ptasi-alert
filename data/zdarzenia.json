@@ -1,12 +1,39 @@
 {
- "aktualizacja": "2026-12-11T10:23+01:00",
+ "aktualizacja": "2026-12-12T03:45+01:00",
  "dni_aktywne": 45,
  "bledy": [
-  "lista GIW str. 1: HTTP Error 503: Service Unavailable",
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
  ],
  "zdarzenia": [
+  {
+   "choroba": "ND",
+   "typ": "drob",
+   "rodzaj": "ognisko",
+   "woj": "wielkopolskie",
+   "powiat": "wolsztyński",
+   "gmina": null,
+   "miejscowosc": null,
+   "potwierdzenie": "media",
+   "tytul_zrodla": "Nowe ognisko ND potwierdzone w powiecie wolsztyńskim - Okiem Rolnika",
+   "liczba": null,
+   "ptaki": null,
+   "data": "2026-12-11",
+   "zrodla": [
+    {
+     "t": "Nowe ognisko ND potwierdzone w powiecie wolsztyńskim - Okiem Rolnika",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUNsa2hZdjNQVGxYeEs4Z0dtVHpSTGJFZmlfVmp0dGxSSkNjb2d3X3ZTTzQxblJlRUF6YUpNYkZKU3NBZ01NTVljTVotX21KNVRfUVJLQUNmZjQ5N0RNR2lyZEU0N2M4UkFMTm93VXZEdDgyRXU2elZuZEQ2OUNlZnhMcGNDZ28?oc=5",
+     "typ": "Okiem Rolnika"
+    }
+   ],
+   "id": "news-f576de8b7b",
+   "lat": 52.0879324,
+   "lon": 16.1002873,
+   "dokladnosc": "powiat",
+   "dodano": "2026-12-12T03:45+01:00",
+   "zrodlo": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUNsa2hZdjNQVGxYeEs4Z0dtVHpSTGJFZmlfVmp0dGxSSkNjb2d3X3ZTTzQxblJlRUF6YUpNYkZKU3NBZ01NTVljTVotX21KNVRfUVJLQUNmZjQ5N0RNR2lyZEU0N2M4UkFMTm93VXZEdDgyRXU2elZuZEQ2OUNlZnhMcGNDZ28?oc=5",
+   "status": "aktywne"
+  },
   {
    "miejscowosc": null,
    "gmina": null,
@@ -5444,7 +5471,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T12:11+01:00",
-   "status": "wygasa"
+   "status": "zniesione"
   },
   {
    "miejscowosc": null,
@@ -5474,7 +5501,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "wygasa"
+   "status": "zniesione"
   },
   {
    "miejscowosc": null,

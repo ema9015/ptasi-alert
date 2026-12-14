@@ -1,11 +1,20 @@
 {
- "aktualizacja": "2026-12-14T00:02+01:00",
+ "aktualizacja": "2026-12-14T11:48+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
-  "wiadomości: HTTP Error 429: Too Many Requests",
-  "wiadomości: HTTP Error 429: Too Many Requests"
+  "https://piwkonin.pl/wp-content/uploads/2023/06/Rozporządzenie-nr-2-z-26-06-2023.pdf: 'ascii' codec can't encode character '\\u0105' in position 39: ordinal not in range(128)",
+  "https://piwkonin.pl/wp-content/uploads/2023/06/Zasady-ochrony-drobiu-przed-chorobą.pdf: 'ascii' codec can't encode character '\\u0105' in position 66: ordinal not in range(128)",
+  "https://piwkonin.pl/wp-content/uploads/2023/06/Wykaz-gatunków-dzikich-ptaków-podlegających-monitorowaniu-w-kierunku-wysoce-zjadliwej-grypy-ptaków.pdf: 'ascii' codec can't encode character '\\xf3' in position 44: ordinal not in range(128)",
+  "https://piwkonin.pl/wp-content/uploads/2023/06/Rozporządzenie-nr-1-z-13-06-2023.pdf: 'ascii' codec can't encode character '\\u0105' in position 39: ordinal not in range(128)",
+  "https://piwkonin.pl/wp-content/uploads/2023/01/Rozporządzenie-w-sprawie-zwalczania-wysoce-zjadliwej-grypy-ptaków-HPAI.pdf: 'ascii' codec can't encode character '\\u0105' in position 39: ordinal not in range(128)",
+  "https://piwkonin.pl/wp-content/uploads/2020/12/Zasady-Ochrony-Drobiu-Przed-Chorobą-.docx: 'ascii' codec can't encode character '\\u0105' in position 66: ordinal not in range(128)",
+  "https://piwkonin.pl/wp-content/uploads/2020/11/Analiza_grypa-ptaków_PIWet_12-listopada-2020.pdf: 'ascii' codec can't encode character '\\xf3' in position 50: ordinal not in range(128)",
+  "wiadomości: HTTP Error 503: Service Unavailable",
+  "wiadomości: HTTP Error 503: Service Unavailable",
+  "wiadomości: HTTP Error 503: Service Unavailable",
+  "wiadomości: HTTP Error 503: Service Unavailable"
  ],
  "zdarzenia": [
   {
@@ -7700,6 +7709,11 @@
      "t": "Komunikat PLW w Koninie.",
      "u": "http://piwkonin.pl/wp-content/uploads/2025/12/KOMUNIKAT-POWIATOWEGO-LEKARZA-WETERYNARII-W-Koninie-ryzyko-ND-sig.pdf",
      "typ": "Strona internetowa Powiatowego Inspektoratu w Koninie"
+    },
+    {
+     "t": "Komunikat PLW w Koninie.",
+     "u": "https://piwkonin.pl/wp-content/uploads/2025/12/KOMUNIKAT-POWIATOWEGO-LEKARZA-WETERYNARII-W-Koninie-ryzyko-ND-sig.pdf",
+     "typ": "Strona internetowa Powiatowego Inspektoratu w Koninie"
     }
    ],
    "id": "reg-65f6ac29e7-1",
@@ -7707,7 +7721,10 @@
    "lon": 16.93,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T14:30+01:00",
-   "status": "zniesione"
+   "status": "zniesione",
+   "ograniczenia": [
+    "wprowadzono drób ze stad objętych zakazem przemieszczania ze względu na"
+   ]
   },
   {
    "miejscowosc": "Boguszewiec",

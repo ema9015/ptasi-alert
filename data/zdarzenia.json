@@ -1,12 +1,39 @@
 {
- "aktualizacja": "2026-12-16T04:54+01:00",
+ "aktualizacja": "2026-12-16T16:13+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
-  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
-  "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2026/6396/akt.pdf: <urlopen error timed out>"
+  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
  ],
  "zdarzenia": [
+  {
+   "choroba": "ND",
+   "typ": "drob",
+   "rodzaj": "ognisko",
+   "woj": "kujawsko-pomorskie",
+   "powiat": "agropolska",
+   "gmina": "Sośno",
+   "miejscowosc": null,
+   "potwierdzenie": "media",
+   "tytul_zrodla": "Ognisko ND w gminie Sośno. Nowe strefy obejmują trzy powiaty - Agropolska",
+   "liczba": null,
+   "ptaki": null,
+   "data": "2026-12-16",
+   "zrodla": [
+    {
+     "t": "Ognisko ND w gminie Sośno. Nowe strefy obejmują trzy powiaty - Agropolska",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbVlLbHNsZ2FEdXBmcDRuNnVqSXlVTEhoZmtGRzAzdV9WUEcyTkEzbmlCd09mWEduT0phWTdqOEtzMXFDSmoyYmFoTHhBRVBKSy12V1pqTFI2c2F0UldyZE1xS2EtWHQ3aFhKWDRLNE93Ry1NZmdOSkVXTnZ2VUl3RGt2aDhiTzJiNlhqSVdBcGxmTkZSVmZlanNmdlRFODM2?oc=5",
+     "typ": "Agropolska"
+    }
+   ],
+   "id": "news-011c377ec8",
+   "lat": 53.3620533,
+   "lon": 17.664754,
+   "dokladnosc": "gmina",
+   "dodano": "2026-12-16T16:13+01:00",
+   "zrodlo": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbVlLbHNsZ2FEdXBmcDRuNnVqSXlVTEhoZmtGRzAzdV9WUEcyTkEzbmlCd09mWEduT0phWTdqOEtzMXFDSmoyYmFoTHhBRVBKSy12V1pqTFI2c2F0UldyZE1xS2EtWHQ3aFhKWDRLNE93Ry1NZmdOSkVXTnZ2VUl3RGt2aDhiTzJiNlhqSVdBcGxmTkZSVmZlanNmdlRFODM2?oc=5",
+   "status": "aktywne"
+  },
   {
    "miejscowosc": "Sulinowo",
    "gmina": "Żnin",

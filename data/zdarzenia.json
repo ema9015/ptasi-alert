@@ -1,7 +1,12 @@
 {
- "aktualizacja": "2026-12-16T23:40+01:00",
+ "aktualizacja": "2026-12-17T03:53+01:00",
  "dni_aktywne": 45,
  "bledy": [
+  "nie znaleziono strony WIW: lubelskie",
+  "nie znaleziono strony WIW: łódzkie",
+  "nie znaleziono strony WIW: małopolskie",
+  "nie znaleziono strony WIW: świętokrzyskie",
+  "nie znaleziono strony WIW: zachodniopomorskie",
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
   "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error _ssl.c:994: The handshake operation timed out>"
@@ -4777,7 +4782,7 @@
    "lon": 19.02,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "aktywne",
+   "status": "wygasa",
    "obszar": null
   },
   {

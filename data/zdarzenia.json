@@ -1,7 +1,8 @@
 {
- "aktualizacja": "2026-12-17T10:28+01:00",
+ "aktualizacja": "2026-12-17T17:01+01:00",
  "dni_aktywne": 45,
  "bledy": [
+  "lista GIW str. 2: HTTP Error 503: Service Unavailable",
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
  ],

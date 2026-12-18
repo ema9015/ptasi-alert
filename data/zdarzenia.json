@@ -1,10 +1,9 @@
 {
- "aktualizacja": "2026-12-18T12:02+01:00",
+ "aktualizacja": "2026-12-18T17:48+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
-  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
-  "wiadomości: HTTP Error 429: Too Many Requests"
+  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
  ],
  "zdarzenia": [
   {
@@ -33,6 +32,36 @@
    "dokladnosc": "powiat",
    "dodano": "2026-12-18T12:02+01:00",
    "zrodlo": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzlWWkFkTXpROEwzNXNubElrVmJCcmJ5dHhJS1RfUU10NU1KZTNJZ1F5akRwVmtQZmtlcWZQLVBoY1pUX2U1N2hINzNEWE5sQ0tBRzVlMmxfdk43a2FDVnpnRVdSbUtUaktvVXFoa3p5YWI0OWFUOWNYUmUxeU1HWXF3NjdjalprbnVaNnNMTE41a0s5LUpn?oc=5",
+   "status": "aktywne"
+  },
+  {
+   "miejscowosc": "Lednogóra",
+   "gmina": "Łubowo",
+   "powiat": "lekarza",
+   "woj": "wielkopolskie",
+   "liczba": null,
+   "ptaki": "drób przyzagrodowy",
+   "nr": null,
+   "data": "2026-12-18",
+   "choroba": "ND",
+   "typ": "drob",
+   "tytul_zrodla": "Komunikat Powiatowego Lekarza Weterynarii w Gnieźnie do hodowców drobiu powiatu gnieźnieńskiego – wersja PDF",
+   "zrodlo": "https://piw.gniezno.pl/wp-content/uploads/2026/12/Pismo_do_hodowcow_drobiu.pdf",
+   "rodzaj": "ognisko",
+   "potwierdzenie": "urzędowe",
+   "zrodlo_rodzaj": "PIW",
+   "zrodla": [
+    {
+     "t": "Komunikat Powiatowego Lekarza Weterynarii w Gnieźnie do hodowców drobiu powiatu gnieźnieńskiego – wersja PDF",
+     "u": "https://piw.gniezno.pl/wp-content/uploads/2026/12/Pismo_do_hodowcow_drobiu.pdf",
+     "typ": "Strona internetowa Powiatowego Inspektoratu w Gnieźnie"
+    }
+   ],
+   "id": "reg-c6d5f6d016-1",
+   "lat": 52.51257,
+   "lon": 17.36612,
+   "dokladnosc": "miejscowosc",
+   "dodano": "2026-12-18T17:48+01:00",
    "status": "aktywne"
   },
   {

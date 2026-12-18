@@ -1,9 +1,11 @@
 {
- "aktualizacja": "2026-12-18T17:48+01:00",
+ "aktualizacja": "2026-12-18T22:00+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
-  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
+  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
+  "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>",
+  "WIW (wielkopolskie): The read operation timed out"
  ],
  "zdarzenia": [
   {

@@ -1,11 +1,40 @@
 {
- "aktualizacja": "2026-12-18T05:45+01:00",
+ "aktualizacja": "2026-12-18T12:02+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
-  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>"
+  "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
+  "wiadomości: HTTP Error 429: Too Many Requests"
  ],
  "zdarzenia": [
+  {
+   "choroba": "HPAI",
+   "typ": "drob",
+   "rodzaj": "ognisko",
+   "woj": "mazowieckie",
+   "powiat": "płocki",
+   "gmina": null,
+   "miejscowosc": null,
+   "potwierdzenie": "media",
+   "tytul_zrodla": "Zjadliwa grypa ptaków już na Mazowszu – ognisko w powiecie płockim - Okiem Rolnika",
+   "liczba": null,
+   "ptaki": null,
+   "data": "2026-12-18",
+   "zrodla": [
+    {
+     "t": "Zjadliwa grypa ptaków już na Mazowszu – ognisko w powiecie płockim - Okiem Rolnika",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzlWWkFkTXpROEwzNXNubElrVmJCcmJ5dHhJS1RfUU10NU1KZTNJZ1F5akRwVmtQZmtlcWZQLVBoY1pUX2U1N2hINzNEWE5sQ0tBRzVlMmxfdk43a2FDVnpnRVdSbUtUaktvVXFoa3p5YWI0OWFUOWNYUmUxeU1HWXF3NjdjalprbnVaNnNMTE41a0s5LUpn?oc=5",
+     "typ": "Okiem Rolnika"
+    }
+   ],
+   "id": "news-82634b5b16",
+   "lat": 52.554717,
+   "lon": 19.9660176,
+   "dokladnosc": "powiat",
+   "dodano": "2026-12-18T12:02+01:00",
+   "zrodlo": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzlWWkFkTXpROEwzNXNubElrVmJCcmJ5dHhJS1RfUU10NU1KZTNJZ1F5akRwVmtQZmtlcWZQLVBoY1pUX2U1N2hINzNEWE5sQ0tBRzVlMmxfdk43a2FDVnpnRVdSbUtUaktvVXFoa3p5YWI0OWFUOWNYUmUxeU1HWXF3NjdjalprbnVaNnNMTE41a0s5LUpn?oc=5",
+   "status": "aktywne"
+  },
   {
    "choroba": "ND",
    "typ": "drob",

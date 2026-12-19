@@ -1,11 +1,10 @@
 {
- "aktualizacja": "2026-12-19T20:39+01:00",
+ "aktualizacja": "2026-12-19T23:35+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
-  "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>",
-  "WIW (lubuskie): <urlopen error [Errno 113] No route to host>"
+  "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>"
  ],
  "zdarzenia": [
   {

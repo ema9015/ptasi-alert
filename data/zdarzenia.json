@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-21T16:59+01:00",
+ "aktualizacja": "2026-12-21T23:57+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
@@ -7,6 +7,34 @@
   "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>"
  ],
  "zdarzenia": [
+  {
+   "choroba": "inne",
+   "typ": "drob",
+   "rodzaj": "ognisko",
+   "woj": "pomorskie",
+   "powiat": null,
+   "gmina": "Żukowo",
+   "miejscowosc": null,
+   "potwierdzenie": "media",
+   "tytul_zrodla": "Ognisko ptasiej grypy w Baninie. W całej gminie Żukowo trzeba zamknąć drób - Kartuzy.info",
+   "liczba": null,
+   "ptaki": null,
+   "data": "2026-12-21",
+   "zrodla": [
+    {
+     "t": "Ognisko ptasiej grypy w Baninie. W całej gminie Żukowo trzeba zamknąć drób - Kartuzy.info",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UMHV5MWNCTFhJMC10OGpXaXo1QWNqVS1BM09Nc2RueldxMm5qTVRTTlJiWVh3RUVSQWFONktER2E5NkNUalZBX2dULUZYcTh1QkoybF9DSmU2a3hlVy1hUUdGNS14Xzd5YlpJ?oc=5",
+     "typ": "Kartuzy.info"
+    }
+   ],
+   "id": "news-7a356d0b5b",
+   "lat": 54.3706551,
+   "lon": 18.3790896,
+   "dokladnosc": "gmina",
+   "dodano": "2026-12-21T23:57+01:00",
+   "zrodlo": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UMHV5MWNCTFhJMC10OGpXaXo1QWNqVS1BM09Nc2RueldxMm5qTVRTTlJiWVh3RUVSQWFONktER2E5NkNUalZBX2dULUZYcTh1QkoybF9DSmU2a3hlVy1hUUdGNS14Xzd5YlpJ?oc=5",
+   "status": "aktywne"
+  },
   {
    "choroba": "HPAI",
    "typ": "drob",

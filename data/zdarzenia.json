@@ -1,13 +1,14 @@
 {
- "aktualizacja": "2026-12-22T19:01+01:00",
+ "aktualizacja": "2026-12-23T00:11+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
   "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>",
-  "WIW (podkarpackie): <urlopen error _ssl.c:994: The handshake operation timed out>",
-  "wiadomości: HTTP Error 429: Too Many Requests",
-  "wiadomości: HTTP Error 429: Too Many Requests"
+  "MODR – komunikaty HPAI/ND (Małopolska): <urlopen error timed out>",
+  "WIW (dolnośląskie): <urlopen error timed out>",
+  "WIW (pomorskie): <urlopen error timed out>",
+  "WIW (wielkopolskie): <urlopen error timed out>"
  ],
  "zdarzenia": [
   {
@@ -5288,7 +5289,7 @@
    "lon": 16.93,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T14:31+01:00",
-   "status": "wygasa"
+   "status": "zniesione"
   },
   {
    "miejscowosc": null,
@@ -8019,36 +8020,6 @@
    "lon": 19.7486111,
    "dokladnosc": "miejscowosc",
    "dodano": "2026-11-10T17:00+01:00",
-   "status": "zniesione"
-  },
-  {
-   "miejscowosc": null,
-   "gmina": null,
-   "powiat": null,
-   "woj": "mazowieckie",
-   "liczba": null,
-   "ptaki": null,
-   "nr": null,
-   "data": "2025-11-17",
-   "choroba": "HPAI",
-   "typ": "komunikat",
-   "tytul_zrodla": "Rozporządzenie Wojewody Mazowieckiego w sprawie zwalczania wysoce zjadliwej grypy ptaków (HPAI)",
-   "zrodlo": "http://www.ostrowmaz.piw.gov.pl/informacje/RozporzadzenieWojewodyHPAI17112025.pdf",
-   "rodzaj": "komunikat",
-   "potwierdzenie": "urzędowe",
-   "zrodlo_rodzaj": "PIW",
-   "zrodla": [
-    {
-     "t": "Rozporządzenie Wojewody Mazowieckiego w sprawie zwalczania wysoce zjadliwej grypy ptaków (HPAI)",
-     "u": "http://www.ostrowmaz.piw.gov.pl/informacje/RozporzadzenieWojewodyHPAI17112025.pdf",
-     "typ": "www.ostrowmaz.piw.gov.pl"
-    }
-   ],
-   "id": "reg-47cce637b8-1",
-   "lat": 52.23,
-   "lon": 21.01,
-   "dokladnosc": "województwo",
-   "dodano": "2026-11-05T12:11+01:00",
    "status": "zniesione"
   }
  ]

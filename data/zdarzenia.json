@@ -1,10 +1,13 @@
 {
- "aktualizacja": "2026-12-22T12:13+01:00",
+ "aktualizacja": "2026-12-22T19:01+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
-  "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>"
+  "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>",
+  "WIW (podkarpackie): <urlopen error _ssl.c:994: The handshake operation timed out>",
+  "wiadomości: HTTP Error 429: Too Many Requests",
+  "wiadomości: HTTP Error 429: Too Many Requests"
  ],
  "zdarzenia": [
   {
@@ -411,6 +414,36 @@
    "lon": 20.63,
    "dokladnosc": "województwo",
    "dodano": "2026-12-01T13:18+01:00",
+   "status": "aktywne"
+  },
+  {
+   "miejscowosc": null,
+   "gmina": null,
+   "powiat": "inspektoraty",
+   "woj": "kujawsko-pomorskie",
+   "liczba": null,
+   "ptaki": null,
+   "nr": null,
+   "data": "2026-11-24",
+   "choroba": "HPAI",
+   "typ": "komunikat",
+   "tytul_zrodla": "Rozp_WKP_49_2026",
+   "zrodlo": "https://www.wiw.bydgoszcz.pl/aktualnosci-hpai/744-rozp-wkp-49-2026",
+   "rodzaj": "komunikat",
+   "potwierdzenie": "urzędowe",
+   "zrodlo_rodzaj": "WIW",
+   "zrodla": [
+    {
+     "t": "Rozp_WKP_49_2026",
+     "u": "https://www.wiw.bydgoszcz.pl/aktualnosci-hpai/744-rozp-wkp-49-2026",
+     "typ": "WIW (kujawsko-pomorskie)"
+    }
+   ],
+   "id": "reg-b49a414d90-1",
+   "lat": 53.12,
+   "lon": 18.01,
+   "dokladnosc": "województwo",
+   "dodano": "2026-12-22T19:01+01:00",
    "status": "aktywne"
   },
   {

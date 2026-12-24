@@ -1,5 +1,5 @@
 {
- "piw_offset": 0,
+ "piw_offset": 29,
  "przetworzone": [],
  "adresy": [
   "http://bialystok.wiw.gov.pl/a,27,nowe-zalecenia-dla-drobiarzy",
@@ -94,6 +94,7 @@
   "http://www.piw.radom.pl/images/pliki/ROZPORZĄDZENIE_13.11.pdf",
   "http://www.piw.torun.pl/index.php/121-ptasia-grypa",
   "http://www.piw.torun.pl/index.php/121-ptasia-grypa/392-komunikat-glw",
+  "http://www.piw.torun.pl/index.php/121-ptasia-grypa/393-rozporzadzenie-nr-48-2026-wojewody-kujawsko-pomorskiego",
   "http://www.piw.torun.pl/index.php/blog-2-columns/114-choroby-zwierzat/239-ptasia-grypa",
   "http://www.piw.torun.pl/index.php/hpai/107-aktualnosci/226-informacje-dla-osob-podrozujacych-z-psem-kotem-fretka",
   "http://www.piwlosice.pl/images/Piwet/aktualnosci/grypa_ptakow/informacja_12_2022.pdf",
@@ -737,6 +738,7 @@
   "CBMiowFBVV95cUxNaUlvQ2Y3WDZQcXNRUWhXZzVCMnI4Rl9hVTdjelA0cGZxd1Roa2lLdjRDZ3k3RDM2RUZORlMxQ21VekdJZU5IVlQ2OGc4VE9ocDZ4ZFI3MnN0ZENYdmlvckhZOVM4d0pOYjdzREJsR0JVTXJIR0xIcTNEX0RpRS0xdDlkWVpIVzJobnJUNzB4Q21Yano4Q1BGQ0piR1JGN2VGMm53",
   "CBMiowFBVV95cUxPVHNXakJiLUNmMW54ajFpbnZhTUxDOWhsSVlERmJrdVJmZnVfQ1FIMi1fMGh2YUo2am9rc1pvcERVUVhDQzR5U01KcnJWeDhsaC03WVBnNzBsbjlXRmlFQWt2Z0lpS0JSZVpzZlNOMm1qRThFNUlNUlJ0ajY4VG51MnBnU0JfX2dqOElrNTg1YXcxVFRsdTBQUGk5NjY2dGIwX0hB",
   "CBMiowFBVV95cUxPc2IxX2gyQURtRDZkS2xSMm05ZlQtRVVpUlF1SWdXb2s2LTZnRXBTMVJaZUxlNU5JNmVFbmd1QWNxWHlNcDJCdmh2UFNuSjBYcl84LUpKb1FHZ3JZRkZaOF9mM2xKWXFOQ2dldW10VFpWYjV0Q0t3bHFQY2RPX04xQU1iWUJmRDVZdE05VUNyTEZBbVRnTmdaVTBjQ0hWYWY1Y280",
+  "CBMipAFBVV95cUxOSFFoTWY5TG1ubjVlampmVE1idHBoajFITEFpLVU3WFAzM2lsdnhNLWhuQWlVd040ZTNQV2NlUjVScFo4NTMwTFBhZ1RYS29veVpWS3RqdmJuLWctLXFGOWNKNkdrRjRQUkdQZDVJaGVlSTRJY3FRMzZoTlIxUTd3NU1ZQllkVVZzZ1pmLVR4RnpGWGs5RkhYMF94dzdiNHNjT2lweA",
   "CBMipAFBVV95cUxOSkExSXJUaXFQXzltcnF0MHZfdk1ST20yN3pWNHVESWFYVTNlc2toMXgxczlfVGhTX2ZqaTY0UzFuN0Zic01IUHhRQkRIMGVsVDItVXloZ0g1OTlWVGNfTU9MM1lnWV8yWU9TR2d1bmNPa3ZkR1U2dnRRSldzMDlaSGtFeWpzTndqVXZ0OUNLZzdrQ1ptV1IzNnhNMjM1enpLQnFabg",
   "CBMipAFBVV95cUxOYXNHQk1tU1p3OWpSRlBOd1ZyNjk0dEVlNldHS0VvRThwNDVmRGdPSnExRHlzYjlGREdyYjFXT2FkMGhMa0Q1YUl4djE2c0RITTlIaW9VWXVMUGgzaWpXdk9EblFxeFR4UjVBeGVmc2xqbXpYbFUwbzl3bEpvOFJXRzVMaWJhYXR6TkgzXzlVOXJob1Z5NDRvODMzLTJ6WDc2ejAwTQ",
   "CBMipgFBVV95cUxNV005Ql9HekhlSWlvRFk2SF91cnpSajZhOTdfZ3Qtc2w3M2JNNk00dzJQLXVOOHpIcGJHZXVlZ1BjcUlQRHg1UGFZQzNORVpCNzBNYk44cmdMT2t0SC1sWHpYWGxYeE1GamN4YVg0YnV2dmM1UzBKZzNFYWN1U2NrYWI2RTM1S2dwT1VfVkdDRm1HWlFIZlpXWWVNZjk4aTAzZUh0ZHJR",
@@ -846,5 +848,5 @@
   "CBMizgFBVV95cUxOMk1fLWN0ZHlhRGJxUGp1T2ttOGZCdDlBTVYwSG5mNE40NE16SUdUT1B3X3RlbFJQcjJjS0NHQ0o5c0J4Z0N6NGhBVkRqZENyZ0FvRno2azZQT0JNelpkT1V3a0ZKT1U1MEtxS3B4c0lKZDJ6UUdKdmNGVlpxZHgtS2RHQmdMa19YejVaM3E1MDJydTNwNzRYdmdoX0ZNNkNRT3BoazhtaUxqY0hmVUdaWmp1Wk1MYkdrNXlWUHI3NTR2MmV5QjRFVjE3Y3B2Zw",
   "CBMizwFBVV95cUxPSXZWb0NnMVBsMHA5M3FxTFZCbmpmZEQ4dFYzbEVLQ0RueV9PX1dEa01na1pIU0I1TnktWFRqMzMxVl90OGgyOXJKSXdXS195bHhvWTBwMFBWNkt2ZFVnLUlPVXNaUURSemdSbnVSZVpYRVFQMXZEbHZTNDJaTDNHWE9mcE5jMUhxVXZ2X3FNWlF0aVpEeTRDUWF2NUowTkdnbU9FOGhEdFRxUTdWMmxZNVp0OFQwdFZZZWZPM3gxQzAxYzNvd3BqWWt2QzE4dkE"
  ],
- "ostatnie_uruchomienie": "2026-12-23T23:15+01:00"
+ "ostatnie_uruchomienie": "2026-12-24T03:47+01:00"
 }

@@ -1,7 +1,12 @@
 {
- "aktualizacja": "2026-12-23T23:15+01:00",
+ "aktualizacja": "2026-12-24T03:47+01:00",
  "dni_aktywne": 45,
  "bledy": [
+  "nie znaleziono strony WIW: lubelskie",
+  "nie znaleziono strony WIW: łódzkie",
+  "nie znaleziono strony WIW: małopolskie",
+  "nie znaleziono strony WIW: świętokrzyskie",
+  "nie znaleziono strony WIW: zachodniopomorskie",
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
   "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>",
@@ -20,6 +25,64 @@
   "Urząd Wojewódzki Białystok: <urlopen error [Errno 101] Network is unreachable>"
  ],
  "zdarzenia": [
+  {
+   "miejscowosc": null,
+   "gmina": null,
+   "powiat": "inspektorat",
+   "woj": "kujawsko-pomorskie",
+   "liczba": null,
+   "ptaki": null,
+   "nr": null,
+   "data": "2026-12-24",
+   "choroba": "HPAI",
+   "typ": "komunikat",
+   "tytul_zrodla": "ROZPORZĄDZENIE NR 48/2026 WOJEWODY KUJAWSKO-POMORSKIEGO",
+   "zrodlo": "http://www.piw.torun.pl/index.php/121-ptasia-grypa/393-rozporzadzenie-nr-48-2026-wojewody-kujawsko-pomorskiego",
+   "rodzaj": "komunikat",
+   "potwierdzenie": "urzędowe",
+   "zrodlo_rodzaj": "PIW",
+   "zrodla": [
+    {
+     "t": "ROZPORZĄDZENIE NR 48/2026 WOJEWODY KUJAWSKO-POMORSKIEGO",
+     "u": "http://www.piw.torun.pl/index.php/121-ptasia-grypa/393-rozporzadzenie-nr-48-2026-wojewody-kujawsko-pomorskiego",
+     "typ": "www.piw.torun.pl"
+    }
+   ],
+   "id": "reg-dcd43c1f58-1",
+   "lat": 53.12,
+   "lon": 18.01,
+   "dokladnosc": "województwo",
+   "dodano": "2026-12-24T03:47+01:00",
+   "status": "aktywne"
+  },
+  {
+   "choroba": "HPAI",
+   "typ": "drob",
+   "rodzaj": "ognisko",
+   "woj": "wielkopolskie",
+   "powiat": "lekarza",
+   "gmina": null,
+   "miejscowosc": null,
+   "potwierdzenie": "media",
+   "tytul_zrodla": "Ognisko HPAI w Baninie. Od 4 grudnia obowiązuje rozporządzenie powiatowego lekarza weterynarii - Kaszuby24",
+   "liczba": null,
+   "ptaki": null,
+   "data": "2026-12-23",
+   "zrodla": [
+    {
+     "t": "Ognisko HPAI w Baninie. Od 4 grudnia obowiązuje rozporządzenie powiatowego lekarza weterynarii - Kaszuby24",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSFFoTWY5TG1ubjVlampmVE1idHBoajFITEFpLVU3WFAzM2lsdnhNLWhuQWlVd040ZTNQV2NlUjVScFo4NTMwTFBhZ1RYS29veVpWS3RqdmJuLWctLXFGOWNKNkdrRjRQUkdQZDVJaGVlSTRJY3FRMzZoTlIxUTd3NU1ZQllkVVZzZ1pmLVR4RnpGWGs5RkhYMF94dzdiNHNjT2lweA?oc=5",
+     "typ": "Kaszuby24"
+    }
+   ],
+   "id": "news-8cc147b59a",
+   "lat": 52.298329,
+   "lon": 17.8552928,
+   "dokladnosc": "powiat",
+   "dodano": "2026-12-24T03:47+01:00",
+   "zrodlo": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSFFoTWY5TG1ubjVlampmVE1idHBoajFITEFpLVU3WFAzM2lsdnhNLWhuQWlVd040ZTNQV2NlUjVScFo4NTMwTFBhZ1RYS29veVpWS3RqdmJuLWctLXFGOWNKNkdrRjRQUkdQZDVJaGVlSTRJY3FRMzZoTlIxUTd3NU1ZQllkVVZzZ1pmLVR4RnpGWGs5RkhYMF94dzdiNHNjT2lweA?oc=5",
+   "status": "aktywne"
+  },
   {
    "choroba": "inne",
    "typ": "drob",

@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-24T22:54+01:00",
+ "aktualizacja": "2026-12-25T03:18+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
@@ -512,7 +512,7 @@
    "lon": 18.01,
    "dokladnosc": "województwo",
    "dodano": "2026-12-22T19:01+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": "Lipinki",

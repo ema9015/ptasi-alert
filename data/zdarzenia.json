@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-25T22:53+01:00",
+ "aktualizacja": "2026-12-26T03:07+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
@@ -5296,7 +5296,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "wygasa"
+   "status": "zniesione"
   },
   {
    "miejscowosc": null,
@@ -5326,7 +5326,7 @@
    "lon": 22.5535534,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T11:07+01:00",
-   "status": "wygasa"
+   "status": "zniesione"
   },
   {
    "miejscowosc": null,

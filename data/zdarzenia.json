@@ -1,28 +1,10 @@
 {
- "aktualizacja": "2026-12-28T02:12+01:00",
+ "aktualizacja": "2026-12-28T09:14+01:00",
  "dni_aktywne": 45,
  "bledy": [
-  "lista GIW str. 1: HTTP Error 503: Service Unavailable",
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
-  "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>",
-  "Urząd Wojewódzki Opole: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Warszawa: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Kraków: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Katowice: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Łódź: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Lublin: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Rzeszów: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Bydgoszcz: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Szczecin: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Olsztyn: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Wrocław: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Gdańsk: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Białystok: <urlopen error [Errno 101] Network is unreachable>",
-  "wiadomości: HTTP Error 503: Service Unavailable",
-  "wiadomości: HTTP Error 503: Service Unavailable",
-  "wiadomości: HTTP Error 503: Service Unavailable",
-  "wiadomości: HTTP Error 503: Service Unavailable"
+  "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>"
  ],
  "zdarzenia": [
   {

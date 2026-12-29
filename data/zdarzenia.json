@@ -1,12 +1,10 @@
 {
- "aktualizacja": "2026-12-29T03:31+01:00",
+ "aktualizacja": "2026-12-29T11:03+01:00",
  "dni_aktywne": 45,
  "bledy": [
-  "lista GIW str. 1: HTTP Error 503: Service Unavailable",
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
-  "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>",
-  "wiadomości: HTTP Error 429: Too Many Requests"
+  "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>"
  ],
  "zdarzenia": [
   {

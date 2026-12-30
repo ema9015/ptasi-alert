@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-30T00:42+01:00",
+ "aktualizacja": "2026-12-30T04:46+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
@@ -5318,6 +5318,66 @@
   {
    "miejscowosc": null,
    "gmina": null,
+   "powiat": "lekarz",
+   "woj": "cała Polska",
+   "liczba": null,
+   "ptaki": null,
+   "nr": null,
+   "data": "2026-10-26",
+   "choroba": "HPAI",
+   "typ": "komunikat",
+   "tytul_zrodla": "Powiatowy Lekarz Weterynarii w Żaganiu zaprasza hodowców drobiu na szkolenie pt. \"Wysoce zjadliwa grypa ptaków (HPAI) oraz rzekomy pomór drobiu (ND)\"",
+   "zrodlo": "https://bip.piw.zagan.pl/a/126/powiatowy-lekarz-weterynarii-w-zaganiu-zaprasza-hodowcow-drobiu-na-szkolenie-pt",
+   "rodzaj": "komunikat",
+   "potwierdzenie": "urzędowe",
+   "zrodlo_rodzaj": "PIW",
+   "zrodla": [
+    {
+     "t": "Powiatowy Lekarz Weterynarii w Żaganiu zaprasza hodowców drobiu na szkolenie pt. \"Wysoce zjadliwa grypa ptaków (HPAI) oraz rzekomy pomór drobiu (ND)\"",
+     "u": "https://bip.piw.zagan.pl/a/126/powiatowy-lekarz-weterynarii-w-zaganiu-zaprasza-hodowcow-drobiu-na-szkolenie-pt",
+     "typ": "PIW Żagań"
+    }
+   ],
+   "id": "reg-5d7599faf0-1",
+   "lat": 52.1080323,
+   "lon": 19.9415837,
+   "dokladnosc": "powiat",
+   "dodano": "2026-12-30T04:46+01:00",
+   "status": "zniesione"
+  },
+  {
+   "miejscowosc": null,
+   "gmina": null,
+   "powiat": "inspektorat",
+   "woj": "cała Polska",
+   "liczba": null,
+   "ptaki": "różne gatunki drobiu oddzielnie",
+   "nr": null,
+   "data": "2026-10-26",
+   "choroba": "HPAI",
+   "typ": "komunikat",
+   "tytul_zrodla": "Zapobieganie grypie ptaków - kampania EFSA #No bird flu (Stop grypie ptaków - chroń swoje gospodarstwo).",
+   "zrodlo": "https://bip.piw.zagan.pl/a/125/zapobieganie-grypie-ptakow-kampania-efsa-no-bird-flu-stop-grypie-ptakow-chron-sw",
+   "rodzaj": "komunikat",
+   "potwierdzenie": "urzędowe",
+   "zrodlo_rodzaj": "PIW",
+   "zrodla": [
+    {
+     "t": "Zapobieganie grypie ptaków - kampania EFSA #No bird flu (Stop grypie ptaków - chroń swoje gospodarstwo).",
+     "u": "https://bip.piw.zagan.pl/a/125/zapobieganie-grypie-ptakow-kampania-efsa-no-bird-flu-stop-grypie-ptakow-chron-sw",
+     "typ": "PIW Żagań"
+    }
+   ],
+   "id": "reg-25b07ea449-1",
+   "lat": 51.2470929,
+   "lon": 22.5535534,
+   "dokladnosc": "powiat",
+   "dodano": "2026-12-30T04:46+01:00",
+   "status": "zniesione"
+  },
+  {
+   "miejscowosc": null,
+   "gmina": null,
    "powiat": "inspektorat",
    "woj": "wielkopolskie",
    "liczba": null,
@@ -5764,6 +5824,36 @@
    "lon": 18.65,
    "dokladnosc": "województwo",
    "dodano": "2026-11-27T14:35+01:00",
+   "status": "zniesione"
+  },
+  {
+   "miejscowosc": null,
+   "gmina": null,
+   "powiat": "inspektorat",
+   "woj": "cała Polska",
+   "liczba": null,
+   "ptaki": null,
+   "nr": null,
+   "data": "2026-10-13",
+   "choroba": "HPAI",
+   "typ": "komunikat",
+   "tytul_zrodla": "Komunikat dotyczący zagrożenia grypą ptaków w związku z jesiennymi migracjami dzikiego ptactwa.",
+   "zrodlo": "https://bip.piw.zagan.pl/a/124/komunikat-dotyczacy-zagrozenia-grypa-ptakow-w-zwiazku-z-jesiennymi-migracjami-dz",
+   "rodzaj": "komunikat",
+   "potwierdzenie": "urzędowe",
+   "zrodlo_rodzaj": "PIW",
+   "zrodla": [
+    {
+     "t": "Komunikat dotyczący zagrożenia grypą ptaków w związku z jesiennymi migracjami dzikiego ptactwa.",
+     "u": "https://bip.piw.zagan.pl/a/124/komunikat-dotyczacy-zagrozenia-grypa-ptakow-w-zwiazku-z-jesiennymi-migracjami-dz",
+     "typ": "PIW Żagań"
+    }
+   ],
+   "id": "reg-6b6ca42985-1",
+   "lat": 51.2470929,
+   "lon": 22.5535534,
+   "dokladnosc": "powiat",
+   "dodano": "2026-12-30T04:46+01:00",
    "status": "zniesione"
   },
   {
@@ -6758,6 +6848,36 @@
    "lon": 15.51,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T19:49+01:00",
+   "status": "zniesione"
+  },
+  {
+   "miejscowosc": null,
+   "gmina": null,
+   "powiat": "inspektorat",
+   "woj": "lubuskie",
+   "liczba": null,
+   "ptaki": null,
+   "nr": null,
+   "data": "2026-05-08",
+   "choroba": "HPAI",
+   "typ": "komunikat",
+   "tytul_zrodla": "Rzekomy pomór drobiu (ND)",
+   "zrodlo": "https://bip.piw.zagan.pl/k/11/rzekomy-pomor-drobiu-nd",
+   "rodzaj": "komunikat",
+   "potwierdzenie": "urzędowe",
+   "zrodlo_rodzaj": "PIW",
+   "zrodla": [
+    {
+     "t": "Rzekomy pomór drobiu (ND)",
+     "u": "https://bip.piw.zagan.pl/k/11/rzekomy-pomor-drobiu-nd",
+     "typ": "PIW Żagań"
+    }
+   ],
+   "id": "reg-8fef39de5f-1",
+   "lat": 51.94,
+   "lon": 15.51,
+   "dokladnosc": "województwo",
+   "dodano": "2026-12-30T04:46+01:00",
    "status": "zniesione"
   },
   {

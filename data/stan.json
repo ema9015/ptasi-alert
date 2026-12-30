@@ -1,5 +1,5 @@
 {
- "piw_offset": 0,
+ "piw_offset": 29,
  "przetworzone": [],
  "adresy": [
   "http://bialystok.wiw.gov.pl/a,27,nowe-zalecenia-dla-drobiarzy",
@@ -180,6 +180,12 @@
   "https://bip.piw.powiat-miedzyrzecki.pl/strona_glowna/10000/195/Apel_Powiatowego_Lekarza_Weterynarii_w_Miedzyrzeczu_do_hodowcow_drobiu_oraz_osob_utrzymujacych_drob_przyzagrodowy_0D_0A/rejestr/",
   "https://bip.piw.zagan.pl/10034/HPAI/",
   "https://bip.piw.zagan.pl/10044/Rzekomy_pomor_drobiu__28ND_29/",
+  "https://bip.piw.zagan.pl/a/124/komunikat-dotyczacy-zagrozenia-grypa-ptakow-w-zwiazku-z-jesiennymi-migracjami-dz",
+  "https://bip.piw.zagan.pl/a/125/zapobieganie-grypie-ptakow-kampania-efsa-no-bird-flu-stop-grypie-ptakow-chron-sw",
+  "https://bip.piw.zagan.pl/a/126/powiatowy-lekarz-weterynarii-w-zaganiu-zaprasza-hodowcow-drobiu-na-szkolenie-pt",
+  "https://bip.piw.zagan.pl/k/10/hpai",
+  "https://bip.piw.zagan.pl/k/11/rzekomy-pomor-drobiu-nd",
+  "https://bip.piw.zagan.pl/k/33/drob",
   "https://bip.piwcieszyn.pl/102.html?file=137",
   "https://bip.piwcieszyn.pl/102.html?file=318",
   "https://bip.piwcieszyn.pl/102.html?file=319",
@@ -865,5 +871,5 @@
   "CBMizwFBVV95cUxPSXZWb0NnMVBsMHA5M3FxTFZCbmpmZEQ4dFYzbEVLQ0RueV9PX1dEa01na1pIU0I1TnktWFRqMzMxVl90OGgyOXJKSXdXS195bHhvWTBwMFBWNkt2ZFVnLUlPVXNaUURSemdSbnVSZVpYRVFQMXZEbHZTNDJaTDNHWE9mcE5jMUhxVXZ2X3FNWlF0aVpEeTRDUWF2NUowTkdnbU9FOGhEdFRxUTdWMmxZNVp0OFQwdFZZZWZPM3gxQzAxYzNvd3BqWWt2QzE4dkE",
   "CBMizwFBVV95cUxPeDBHSnZOaVFYSDdPMTAwQjNIaFYzZWNyLU16c0Ryd2E1UlJiX0lKSlhocjBkRE93RkpnRzFNUlNpcXBDUHVxT2RXYVhTZUJ2dDJ5U2JEZGhrNl93RjUybHpUbElCaXllNVZ0ZUV5c3Fhb1JaRXp6N2FJMEtqTnVKZ19ycW1GWm9DTElteXRwNUIxT2xIRi1QV3BqQ2ZKY2d3d3ZRVFl0V0hraTVwSlE3aXZzd3Ewc1hpd2hhRTd6VEdnY1dBRVV0ZGNuVVROWHM"
  ],
- "ostatnie_uruchomienie": "2026-12-30T00:42+01:00"
+ "ostatnie_uruchomienie": "2026-12-30T04:46+01:00"
 }

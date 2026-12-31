@@ -1,11 +1,17 @@
 {
- "aktualizacja": "2026-12-30T19:44+01:00",
+ "aktualizacja": "2026-12-31T01:12+01:00",
  "dni_aktywne": 45,
  "bledy": [
+  "lista GIW str. 2: HTTP Error 503: Service Unavailable",
+  "nie znaleziono strony WIW: lubelskie",
+  "nie znaleziono strony WIW: łódzkie",
+  "nie znaleziono strony WIW: małopolskie",
+  "nie znaleziono strony WIW: świętokrzyskie",
+  "nie znaleziono strony WIW: zachodniopomorskie",
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
   "Wojewoda Świętokrzyski – komunikaty: <urlopen error timed out>",
   "Dziennik Urzędowy Woj. Warmińsko-Mazurskiego: <urlopen error timed out>",
-  "wiadomości: HTTP Error 429: Too Many Requests"
+  "https://edzienniki.bydgoszcz.uw.gov.pl/WDU_C/2026/6768/akt.pdf: <urlopen error timed out>"
  ],
  "zdarzenia": [
   {

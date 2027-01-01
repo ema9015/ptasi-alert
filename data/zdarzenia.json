@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2026-12-31T22:16+01:00",
+ "aktualizacja": "2027-01-01T03:02+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
@@ -482,7 +482,7 @@
    "lon": 19.02,
    "dokladnosc": "województwo",
    "dodano": "2026-12-01T13:18+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -512,7 +512,7 @@
    "lon": 20.63,
    "dokladnosc": "województwo",
    "dodano": "2026-12-01T13:18+01:00",
-   "status": "aktywne"
+   "status": "wygasa"
   },
   {
    "miejscowosc": null,
@@ -4924,7 +4924,7 @@
    "lon": 19.02,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "wygasa"
+   "status": "zniesione"
   },
   {
    "miejscowosc": "Wisła Mała\n Aktualności \n 22",
@@ -4954,7 +4954,7 @@
    "lon": 19.02,
    "dokladnosc": "województwo",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "wygasa"
+   "status": "zniesione"
   },
   {
    "miejscowosc": "Wisła Mała\n Aktualności \n 22",
@@ -5025,7 +5025,7 @@
    "lon": 18.8912467,
    "dokladnosc": "powiat",
    "dodano": "2026-11-05T13:09+01:00",
-   "status": "wygasa"
+   "status": "zniesione"
   },
   {
    "miejscowosc": null,

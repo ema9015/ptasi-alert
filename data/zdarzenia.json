@@ -1,5 +1,5 @@
 {
- "aktualizacja": "2027-01-02T04:40+01:00",
+ "aktualizacja": "2027-01-02T11:53+01:00",
  "dni_aktywne": 45,
  "bledy": [
   "Wojewoda Wielkopolski – rozporządzenia: <urlopen error timed out>",
@@ -17,8 +17,7 @@
   "Urząd Wojewódzki Olsztyn: <urlopen error [Errno 101] Network is unreachable>",
   "Urząd Wojewódzki Wrocław: <urlopen error [Errno 101] Network is unreachable>",
   "Urząd Wojewódzki Gdańsk: <urlopen error [Errno 101] Network is unreachable>",
-  "Urząd Wojewódzki Białystok: <urlopen error [Errno 101] Network is unreachable>",
-  "wiadomości: HTTP Error 429: Too Many Requests"
+  "Urząd Wojewódzki Białystok: <urlopen error [Errno 101] Network is unreachable>"
  ],
  "zdarzenia": [
   {
